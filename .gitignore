@@ -1,0 +1,36 @@
+# --- Данные игры: не распространяются (см. docs/PORT-PLAN.md § 6) ---
+default.xex
+*.xex
+*.iso
+*.wad
+
+# Сгенерированный код — производная от игры, хранится только локально
+build_native/
+generated/
+native_shaders/
+
+# Сборки
+build/
+build_*/
+out/
+*.o
+*.obj
+*.a
+
+# Артефакты NRO / ELF
+*.nro
+*.nso
+*.elf
+
+# Логи
+*.log
+darkness.log
+
+# ОС и IDE
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vs/
+.vscode/
+.idea/
+*.user
